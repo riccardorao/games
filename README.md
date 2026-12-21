@@ -1,7 +1,6 @@
 # Giochi
 
 - [Halfway](#halfway): gioco da tavolo per due persone
-- [Fantacalcio](fantacalcio/README.md): la tua lega di Leghe Fantacalcio nel terminale e in una dashboard
 
 ## Halfway
 
