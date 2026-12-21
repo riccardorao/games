@@ -1,4 +1,4 @@
-# riccardorao.com is built from this repository's main (Halfway, the Spades Scorer and Fantacalcio). A push to
+# riccardorao.com is built from this repository's main (Halfway and the Spades Scorer). A push to
 # main asks Vercel to build the site again, so a change here reaches the site without anyone touching the
 # website's repository.
 #

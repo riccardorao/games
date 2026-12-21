@@ -1,7 +1,6 @@
 # Giochi
 
 - [Halfway](#halfway): gioco da tavolo per due persone
-- [Fantacalcio](fantacalcio/README.md): la tua lega di Leghe Fantacalcio nel terminale e in una dashboard
 
 ## Halfway
 
@@ -68,6 +67,5 @@ The website does not keep a copy of these games: at every deploy it fetches this
 |---|---|
 | Halfway | `halfway/index.html` |
 | Spades Scorer | `picche/index.html` |
-| Fantacalcio | `fantacalcio/share_template.html` (the page) and `fantacalcio/fanta.py` (the code that runs on Vercel and logs in to Leghe Fantacalcio) |
 
 A push to `main` asks Vercel to build the site again (`.github/workflows/redeploy-site.yml`).
